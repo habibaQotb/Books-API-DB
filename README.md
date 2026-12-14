@@ -28,7 +28,7 @@ A REST API built with Node.js, Express, and MongoDB (via Mongoose) that manages 
     ```bash
     npm install
     ```
-4. Configure your MongoDB connection URI in `app.js` (or via environment variables) and ensure `models/BooksSchema.js` is present.
+4. Copy `.env.example` to `.env`, set `MONGODB_URI` to your MongoDB connection string, and ensure `models/BooksSchema.js` is present.
 5. Start the server
     ```bash
     node app.js
